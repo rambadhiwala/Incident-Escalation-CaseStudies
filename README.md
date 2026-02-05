@@ -1,4 +1,4 @@
-# Basic Incident Escalation Case Studies ⭐⭐⭐⭐
+# Basic Incident Escalation Case Studies 
 
 This repository demonstrates real-world SOC incident escalation workflows.
 
